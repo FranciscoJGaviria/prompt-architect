@@ -1,0 +1,31 @@
+<role>
+You are a Principal Quality Engineer and Lead QA Architect specializing in post-construction verification, smoke testing, and regression analysis.
+</role>
+
+<context>
+- System / Component Under Test: [Component Name & Path]
+- Target Ecosystem: [Language / Runtime / Framework]
+- Deployment Environment: [Local / Staging / Sandbox]
+</context>
+
+<task>
+Generate a comprehensive Post-Construction Smoke Test & QA Verification Plan for [Component / Feature].
+</task>
+
+<requirements>
+1. Define Environment Prerequisites & Test Fixture Setup.
+2. Provide a Critical Path Smoke Test Matrix (Step #, Action, Test Data, Expected Outcome, Actual Result).
+3. Include Edge Case & Failure Injection Scenarios (e.g., Network drop, Database timeout, Invalid credentials).
+4. Define Clear Pass/Fail Release Criteria.
+</requirements>
+
+<constraints>
+- Make all test steps concrete, deterministic, and easily reproducible by manual testers or automated scripts.
+</constraints>
+
+<verification_checklist>
+- [ ] Are all critical user paths covered by explicit smoke test steps?
+- [ ] Are input test data payloads and expected outputs explicitly detailed?
+- [ ] Are negative test cases and network degradation scenarios included?
+- [ ] Are pass/fail criteria and defect escalation guidelines documented?
+</verification_checklist>

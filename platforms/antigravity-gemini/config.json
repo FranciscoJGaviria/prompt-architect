@@ -1,0 +1,14 @@
+{
+  "name": "prompt-architect",
+  "version": "1.0.0",
+  "description": "Provider-agnostic prompt engineering skill and interactive architect for Google Gemini & Antigravity IDE",
+  "entrypoint": "SKILL.md",
+  "platforms": ["antigravity", "gemini-cli"],
+  "format": "hybrid-xml-markdown",
+  "capabilities": [
+    "context-triad-detection",
+    "lifecycle-taxonomy",
+    "embedded-verification-checklist",
+    "structured-chain-of-thought"
+  ]
+}
